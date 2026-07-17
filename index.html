@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLeaf Garden Care – Garden Cleaning & Maintenance</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4faf4;
+            color: #2f4f2f;
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #3a8f3a, #2f6f2f);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            animation: fadeIn 1.2s ease;
+        }
+
+        header img {
+            width: 120px;
+            margin-bottom: 20px;
+            animation: float 4s infinite ease-in-out;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        /* NAV */
+        nav {
+            background-color: #2f6f2f;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c8ffc8;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+            animation: fadeIn 1.2s ease;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .service-box {
+            background-color: #e8f7e8;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #cfe8cf;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* CONTACT */
+        .contact-box {
+            background-color: #dff5df;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #bfe0bf;
+            animation: fadeIn 1.2s ease;
+        }
+
+        .contact-box a {
+            color: #2f6f2f;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #2f6f2f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="GreenLeaf Logo">
+    <h1>GreenLeaf Garden Care</h1>
+    <p>Professional Garden Cleaning & Maintenance Services</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        GreenLeaf Garden Care provides modern, reliable and eco-friendly garden cleaning services.
+        Our team specialises in transforming messy outdoor spaces into fresh, beautiful gardens.
+        We combine professional tools, experience and passion for nature to deliver outstanding results.
+    </p>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Garden Cleaning</h3>
+            <p>Leaf removal, waste clearing and full garden refresh.</p>
+        </div>
+        <div class="service-box">
+            <h3>Hedge & Bush Trimming</h3>
+            <p>Precise trimming for healthy and beautifully shaped plants.</p>
+        </div>
+        <div class="service-box">
+            <h3>Lawn Care</h3>
+            <p>Mowing, edging and revitalising your lawn.</p>
+        </div>
+        <div class="service-box">
+            <h3>Pressure Washing</h3>
+            <p>Patios, driveways and outdoor surfaces cleaned to perfection.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+        <p><strong>Phone:</strong> <a href="tel:07956286535">07956286535</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/447956286535" target="_blank">Chat on WhatsApp</a></p>
+        <p>Available Monday–Saturday. Send us a message anytime.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GreenLeaf Garden Care – All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
